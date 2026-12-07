@@ -109,3 +109,16 @@ print(print.__doc__)
 #     a file-like object (stream); defaults to the current sys.stdout.
 #   flush
 #     whether to forcibly flush the stream.
+
+print('Imie:', imie)  # Imie: Radek
+print('Imie:', imie, sep="_ _")  # Imie:_ _Radek
+
+print("Radek:", end="-")
+print("Tomek")  # Radek:-Tomek
+print("Nowa linia")  # Nowa linia
+
+starszy = "Witaj %s!"  # %s - str
+print(starszy % imie)  # Witaj Radek! %s -> imie
+
+# zabraniam używać
+print("Witaj {}!".format("Radek"))
