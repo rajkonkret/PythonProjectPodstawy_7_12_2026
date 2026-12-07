@@ -56,3 +56,6 @@ print(tekst.count("a", 3, 3))  # wystapi 0
 
 print(tekst.removeprefix("Witaj"))  # " Świecie"
 print(tekst.removesuffix("Świecie"))  # "Witaj "
+
+# strip() - usunięcie białych znaków, wiodących i końćzących spacji
+print(tekst.removesuffix("Świecie").strip())  # "Witaj"
