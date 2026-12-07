@@ -49,3 +49,10 @@ print(tekst.lower().count("w"))  # występuje 2 razy
 
 # Witaj Świecie
 # 0123456789... numerowanie od zera
+
+print(tekst.count("j", 0, 4))  # występuje 0 razy, z prawej strony zbiór otwarty -> 0123
+print(tekst.count("a", 3, 4))  # wystapi raz 1
+print(tekst.count("a", 3, 3))  # wystapi 0
+
+print(tekst.removeprefix("Witaj"))  # " Świecie"
+print(tekst.removesuffix("Świecie"))  # "Witaj "
