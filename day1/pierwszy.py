@@ -73,10 +73,20 @@ print(type(age))  # <class 'str'>
 
 print(age * 2)  # RadekRadek
 
-# podpowiedzi typów
+# podpowiedzi typów (hinty)
 name: str = "Radek"
 print(name)
 print(type(name))  # <class 'str'>
 
 name = 90
 print(name)  # 90
+
+# mypy, pyright, ruff
+# pip - menadzer pakietów
+# pip install mypy
+# (.venv) PS C:\Users\CSComarch\PycharmProjects\PythonProjectPodstawy_7_12_2026> mypy .\day1\pierwszy.py
+# day1\pierwszy.py:70: error: Incompatible types in assignment (expression has type "str", variable has type "int")  [assignment]
+# day1\pierwszy.py:77: error: Name "name" already defined on line 61  [no-redef]
+# day1\pierwszy.py:81: error: Incompatible types in assignment (expression has type "int", variable has type "str")  [assignment]
+# Found 3 errors in 1 file (checked 1 source file)
+# (.venv) PS C:\Users\CSComarch\PycharmProjects\PythonProjectPodstawy_7_12_2026>
