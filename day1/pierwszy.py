@@ -55,3 +55,28 @@ print(168 * "35")  # 35353535353535353535353535353535353535353535353535353535353
 print(168 * 35)  # 5880
 
 print(int(168) * int("35"))  # 5880
+
+# zmienna - pudełko na dane, szuflada
+
+name = "Radek"
+print(name)  # wypisanie zawartosci zmiennej, Radek
+print(type(name))  # <class 'str'>
+
+age = 89
+print(age)  # 89
+print(type(age))  # <class 'int'>
+
+# typowanie dynamiczne
+age = 'Radek'
+print(age)  # Radek
+print(type(age))  # <class 'str'>
+
+print(age * 2)  # RadekRadek
+
+# podpowiedzi typów
+name: str = "Radek"
+print(name)
+print(type(name))  # <class 'str'>
+
+name = 90
+print(name)  # 90
