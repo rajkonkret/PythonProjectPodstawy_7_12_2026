@@ -121,4 +121,4 @@ starszy = "Witaj %s!"  # %s - str
 print(starszy % imie)  # Witaj Radek! %s -> imie
 
 # zabraniam używać
-print("Witaj {}!".format("Radek"))
+print("Witaj {}!".format("Radek"))  # Witaj Radek!
