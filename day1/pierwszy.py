@@ -44,3 +44,14 @@ import sys
 print(sys.int_info)
 # sys.int_info(bits_per_digit=30, sizeof_digit=4,
 # default_max_str_digits=4300, str_digits_check_threshold=640)
+
+# print("29" + 80) # TypeError: can only concatenate str (not "int") to str
+
+# rzutowanie typów
+print(int("39") + int(30))  # 69
+print("Radek" + str(1))  # Radek1
+
+print(168 * "35")  # 353535353535353535353535353535353535353535353535353535353535353535353535...
+print(168 * 35)  # 5880
+
+print(int(168) * int("35"))  # 5880
