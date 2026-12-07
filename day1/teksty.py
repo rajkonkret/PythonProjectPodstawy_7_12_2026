@@ -30,3 +30,22 @@ print(tekst.title())
 print(tekst)  # Witaj Świecie
 
 print(len(tekst))  # 13 len() - długosc sekwencji
+
+# Witaj Świecie
+# 0123456789... numerowanie od zera
+
+print(tekst[0])  # W
+print(tekst[1])  # i
+print(tekst[7])  # w
+
+print(tekst.index("a"))  # index numer: 3
+
+# "e"
+print(tekst.index("e"))  # index 9 - pierwszy z lewej
+print(tekst.count("e"))  # występuje 2 razy
+
+# "w"
+print(tekst.lower().count("w"))  # występuje 2 razy
+
+# Witaj Świecie
+# 0123456789... numerowanie od zera
