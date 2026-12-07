@@ -56,3 +56,44 @@ print(type(czy_znasz_pythona))  # <class 'bool'>, boolean, typ logiczny
 
 print(int(True))  # 1
 print(int(False))  # 0
+
+# bool() - rzutowanie na typ logiczny
+print(bool(1))  # True
+print(bool(0))  # False
+
+print(bool(100))  # True
+print(bool(-100))  # True
+
+print(bool("Radek"))  # True
+
+print(bool(""))  # False
+print(bool("0"))  # True
+
+print(None)  # odpowiednik null, stan nieokreślony, nie wiem
+print(bool(None))  # False
+
+# operacje logiczne
+print(40 * "-")
+
+# and - i
+print(False and True)
+print(False and False)
+print(True and False)
+print(True and True)  # # True
+# ----------------------------------------
+# False
+# False
+# False
+# True
+
+# or - lub
+print(40 * "-")
+print(False or True)
+print(False or False)  # # False
+print(True or False)
+print(True or True)
+# ----------------------------------------
+# True
+# False
+# True
+# True
