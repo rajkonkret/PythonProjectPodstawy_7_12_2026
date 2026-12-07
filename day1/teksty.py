@@ -66,3 +66,46 @@ print(type(encode_s))  # <class 'bytes'> typ bajtowy
 # \xc5\x9a kod Ś w unicode
 # \x znak w systemie szesnastkowy
 print(encode_s.decode('utf-8'))  # Witaj Świecie
+
+imie = "Radek"
+print(len(imie))  # długosc 5
+
+# Mam na imię ... .
+print("Mam na imię " + str(imie) + ".")
+# Mam na imię Radek.
+
+print("Mam na imię", imie, ".")  # Mam na imię Radek .
+print("Mam na imię", imie, "\b.")  # Mam na imię Radek.
+# \b backspace
+
+# f-string - wstrzyknięcie zawartosći zmiennej do tekstu
+tekst_format = f"Mam na imię {imie}."
+print(tekst_format)  # Mam na imię Radek.
+
+tekst_format = f"\tMam na imię {imie}.\nLubię Pythona.\b"
+# \t tab
+# \n znak nowej linia
+print(tekst_format)
+# "	 Mam na imię Radek.
+# Lubię Pythona"
+
+print(f"""   Mam na imię {imie}
+i lubie Pythona.""")
+# "   Mam na imię Radek
+# i lubie Pythona."
+
+print('''tekst''')  # tekst
+
+"""
+komentarz
+    wielolinijkowy - docstring"""
+
+print(print.__doc__)
+#   sep
+#     string inserted between values, default a space.
+#   end
+#     string appended after the last value, default a newline.
+#   file
+#     a file-like object (stream); defaults to the current sys.stdout.
+#   flush
+#     whether to forcibly flush the stream.
