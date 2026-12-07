@@ -1,0 +1,46 @@
+# https://peps.python.org/pep-0008/
+# lower_case_with_underscores
+
+print()  # wypisz/wydrukuj
+# Process finished with exit code 0 - program wykonał się bez błędu
+
+print("Witaj Świecie")
+print('Witaj Świecie')
+# Witaj Świecie
+# Witaj Świecie
+
+# ctrl /
+# print('Radek")
+#   File "C:\Users\CSComarch\PycharmProjects\PythonProjectPodstawy_7_12_2026\day1\pierwszy.py", line 12
+#     print('Radek")
+#           ^
+# SyntaxError: unterminated string literal (detected at line 12)
+#
+# Process finished with exit code 1
+
+print("Radek")
+print("Radek")
+print("Radek")
+print("Radek")
+print("Radek")
+print("Radek")
+print("Radek")
+# ctrl d - powielanie linii
+
+# type() - sprawdzenie typu danych
+print(type("Radek"))  # <class 'str'>, string, tekstowy
+
+# ctrl alt l - formatowanie
+print("29" + "89")  # 2989, konkatenacja, łaczennie tekstów
+
+print(29 + 90)  # 119
+print("Radek" + "1")  # Radek1
+
+print(type(90))  # <class 'int'>
+
+# sys
+import sys
+
+print(sys.int_info)
+# sys.int_info(bits_per_digit=30, sizeof_digit=4,
+# default_max_str_digits=4300, str_digits_check_threshold=640)
