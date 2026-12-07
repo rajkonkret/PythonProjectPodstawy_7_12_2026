@@ -38,4 +38,8 @@ print(f"{user:>15}")  # "          Tomek"
 print(f"{user:^15}")  # "     Tomek     "
 print(f"{user:.^15}")  # ".....Tomek....."
 
-
+print(liczba)  # 987098789543123456
+print(f"Nasza duża liczba: {liczba:,}")  # Nasza duża liczba: 987,098,789,543,123,456
+print(f"Nasza duża liczba: {liczba:_}")  # Nasza duża liczba: 987_098_789_543_123_456
+print(f"Nasza duża liczba: {liczba:_}".replace("_", " "))  # Nasza duża liczba: 987 098 789 543 123 456
+print(f"Nasza duża liczba: {liczba:_}".replace("_", "."))  # Nasza duża liczba: 987.098.789.543.123.456
