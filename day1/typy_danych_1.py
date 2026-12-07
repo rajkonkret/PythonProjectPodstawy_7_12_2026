@@ -17,4 +17,9 @@ print(rok % wiek)  # modulo, reszta z dzielenia 5
 
 print(10 % 3)  # reszta 1
 
+print(wiek ** rok)  # potęgowanie
+print(len(str(wiek ** rok)))  # 3388 znaków
 
+# print(len(str(wiek ** rok ** 2)))
+# ValueError: Exceeds the limit (4300 digits) for integer string conversion;
+# use sys.set_int_max_str_digits() to increase the limit
