@@ -103,6 +103,21 @@ if (n := len(a)) > 3:
 # Długość wynosi: 5, więcej niż 3.
 
 # pobrac zarobki
-# jsli zarobki mniejsz eniz 10000 podatek 0%,
+# jsli zarobki mniejsze niz 10000 podatek 0%,
 # dla pozostałych 90%
 # wypisać obliczony podatek
+
+# 20% od 10000 do 39999
+# 40% od 40000 do 99999
+zarobki = int(input("Podaj zarobki: "))
+poatek = 0
+if zarobki < 10_000:
+    podatek = 0
+elif zarobki < 40_000:
+    podatek = 0.2
+elif zarobki < 100_000:
+    podatek = 0.4
+else:
+    podatek = 0.9
+
+print(f"Podatek wynosi: {zarobki * podatek} pln.")
