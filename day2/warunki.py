@@ -143,30 +143,49 @@ print("Rabat wynosi:", rabat)  # Rabat wynosi: 25
 # spam *= 1    spam = spam * 1
 # spam /= 1    spam = spam / 1
 # spam %= 1    spam = spam % 1
-punkty = 0
+# punkty = 0
+#
+# odp = input("Podaj Stolicę Francji:")
+# if odp.strip().casefold() == "Paryż".casefold():
+#     print("Odpowiedź prawidłowa")
+#     # punkty = punkty + 1
+#     punkty += 1
+# else:
+#     print("Błąd")
+#
+# odp = input("Kto drużyna wygrała Mundial 2026: ")
+# if odp.strip().casefold() == "Hiszpania".casefold():
+#     print("Odpowiedź prawidłowa")
+#     # punkty = punkty + 1
+#     punkty += 1
+# else:
+#     print("Błąd")
+#
+# odp = input("Jaki Król jest na banknocie 200zł: ")
+# if odp.strip().casefold() == "Zygmunt".casefold():
+#     print("Odpowiedź prawidłowa")
+#     # punkty = punkty + 1
+#     punkty += 1
+# else:
+#     print("Błąd")
+#
+# print("Punkty:", punkty)
 
-odp = input("Podaj Stolicę Francji:")
-if odp.strip().casefold() == "Paryż".casefold():
-    print("Odpowiedź prawidłowa")
-    # punkty = punkty + 1
-    punkty += 1
+typ_systemu = "email"
+error = "error"
+lista_b = []  # pusta lista
+
+if typ_systemu == "console":
+    print("Stało się coś straznego!")
+elif typ_systemu == "email":
+    print("System email")
+    if error == "medium":
+        lista_b.append("Ostrzeżenie")
+    elif error == "error":
+        lista_b.append("Krytyczny")
 else:
-    print("Błąd")
+    print("inny")
 
-odp = input("Kto drużyna wygrała Mundial 2026: ")
-if odp.strip().casefold() == "Hiszpania".casefold():
-    print("Odpowiedź prawidłowa")
-    # punkty = punkty + 1
-    punkty += 1
-else:
-    print("Błąd")
-
-odp = input("Jaki Król jest na banknocie 200zł: ")
-if odp.strip().casefold() == "Zygmunt".casefold():
-    print("Odpowiedź prawidłowa")
-    # punkty = punkty + 1
-    punkty += 1
-else:
-    print("Błąd")
-
-print("Punkty:", punkty)
+print(lista_b)
+# System email
+# ['Krytyczny']
