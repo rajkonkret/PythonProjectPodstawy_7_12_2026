@@ -124,3 +124,13 @@ print(lista.index("Tomek"))
 lista.remove("Tomek")
 print(lista)
 # ['Radek', 'Ola', 'Ania', 'Zenek', 'Klaudia', 'Kasia', 'Marek', 'Tomek']
+
+# usunięcie po indeksie, zwraca usunięty element
+print(lista.pop(2))  # Ania
+print(lista)
+# ['Radek', 'Ola', 'Zenek', 'Klaudia', 'Kasia', 'Marek', 'Tomek']
+
+zmienna = lista.pop()  # usunie ostatni element
+print(zmienna)  # Tomek
+
+
