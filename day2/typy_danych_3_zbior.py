@@ -1,6 +1,7 @@
 # zbior (set) - przechowuje unikalne wrtosci
 # nie zachowuje kolejności
 # nie ma indeksu
+# hashowany
 
 lista = [44, 55, 66, 777, 33, 22, 11, 33, 11, 777]
 zbior = set(lista)  # rzutowanie na zbiór
@@ -71,4 +72,18 @@ zbior.update(zbior_2)
 print(zbior)  # {777, 11, 44, 12.34, 18, 52, 22, 24, 25, 667, 62}
 
 # krotke, liste
+krotka = tuple(zbior)
+print(krotka)
+# (777, 11, 44, 12.34, 18, 52, 22, 24, 25, 667, 62)
 
+lista = list(zbior)
+print(lista)
+# [777, 11, 44, 12.34, 18, 52, 22, 24, 25, 667, 62]
+
+# in
+# sprawdzenie czy element istnieje w kolekcji
+
+print(667 in lista)  # True
+print(667 in krotka)  # True
+print(667 in zbior)  # True
+print(677 in zbior)  # False
