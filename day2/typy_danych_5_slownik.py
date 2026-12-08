@@ -77,9 +77,21 @@ print(dict_small)  # {'x': 20, 'a': 4, 'z': 89}
 
 # napisac aplikacje kalkulator
 # a + b
-a = int(input("Podaj wartośc a:"))
-b = input("Podaj wartośc b:")
-print(int(a) + float(b))
+# a = int(input("Podaj wartośc a:"))
+# b = input("Podaj wartośc b:")
+# print(int(a) + float(b))
 # Podaj wartośc a:6
 # Podaj wartośc b:9
 # 15.0
+
+# napisac program słownik pol-ang
+pol_ang = {"pies": "dog", "kot": "cat", "dach": "roof"}
+print("Znam takie słowa:", pol_ang.keys())
+odp = input("Podaj słówko do przetłumaczenia: ")
+
+print(f"""
+Prawidłowa odpowiedź dla: {odp}
+to: {pol_ang.get(odp.strip().casefold(), "Nie mam takiego słowa")}
+""")
+# Prawidłowa odpowiedź dla:  Pies
+# to: dog
