@@ -40,3 +40,13 @@ print(dictionary)
 # wypisac Tomek
 print(dictionary['imie'])  # ['Radek', 'Tomek', 'Anna']
 print(dictionary['imie'][1])  # Tomek
+
+# print(dictionary['Imie'])  # KeyError: 'Imie'
+print(dictionary['Imie'.lower()])  # ['Radek', 'Tomek', 'Anna']
+
+print(dictionary.get("Imie"))  # None
+print(dictionary.get("Imie", "default"))  # "default"
+
+print(chr(223))  # ß
+print("\u00DF")  # ß
+print("\N{LATIN SMALL LETTER SHARP S}")  # ß
