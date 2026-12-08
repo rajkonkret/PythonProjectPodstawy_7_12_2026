@@ -58,3 +58,12 @@ print(name1 == name2)  # False
 print(name1.lower() == name2.lower())  # False
 # Return a version of the string suitable for caseless comparisons.
 print(name1.casefold() == name2.casefold())  # True
+
+dictionary.update({'date': '12-12-2067'})
+print(dictionary)
+# {'imie': ['Radek', 'Tomek', 'Anna'], 'wiek': 54, 'date': '12-12-2067'}
+
+# [('imie', 'Radek'), ('wiek', 54)]
+dict_small = {'x': 20}
+dict_small.update([('a', 4), ('z', 89)])
+print(dict_small)  # {'x': 20, 'a': 4, 'z': 89}
