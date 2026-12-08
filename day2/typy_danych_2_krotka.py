@@ -27,3 +27,42 @@ print(tupla_imiona.index("Radek"))  # index 2
 print(tupla_imiona.count("Radek"))  # wystepuje 1 raz
 
 print(len(tupla_imiona))  # długośc 4
+
+tup = 1, 2
+print(type(tup))  # <class 'tuple'>
+
+# a - pierwszy, b - drugi
+a = tup[0]
+b = tup[1]
+print(a, b)  # 1 2
+
+# rozpakowanie tupli
+c, d = tup
+print(c, d)  # 1 2
+
+# zamienic miejscami a, b
+a, b = b, a
+print(a, b)  # 2 1
+
+print(tupla_imiona)  # ('Zenek', 'Marek', 'Radek', 'Ania')
+
+# name1, name2, name3
+
+# name1, name2, name3 = tupla_imiona  # ValueError: too many values to unpack (expected 3, got 4)
+
+name1, name2, *name3 = tupla_imiona  # * - worek na pozostałe dane
+print(name1, name2, name3)  # Zenek Marek ['Radek', 'Ania']
+
+name1, *name2, name3 = tupla_imiona  # * - worek na pozostałe dane
+print(name1, name2, name3)  # Zenek ['Marek', 'Radek'] Ania
+
+*name1, name2, name3 = tupla_imiona  # * - worek na pozostałe dane
+print(name1, name2, name3)  # ['Zenek', 'Marek'] Radek Ania
+
+# sorted() - sortowanie, zwraca nową listę
+print(sorted(tupla_imiona))
+# ['Ania', 'Marek', 'Radek', 'Zenek']
+print(tupla_imiona)  # ('Zenek', 'Marek', 'Radek', 'Ania'), bez zmian
+
+lista = list(tupla_imiona)
+print(lista)  # ['Zenek', 'Marek', 'Radek', 'Ania']
