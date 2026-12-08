@@ -160,3 +160,19 @@ print(lista_copy)  # ['Radek', 'Ola', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
 print(id(lista))  # 1787770952320
 print(id(lista2))  # 1787770952320
 print(id(lista_copy))  # 1787772878656
+
+liczby = [54, 999, 12.34, 34, 567, 999]
+print(type(liczby))  # <class 'list'>
+
+# wypisac liczby
+# nadpisac czwarty element
+# wyciagnąc elementy od pierwszego do trzeciego włacznie
+# wypisac po indeksie ujemnym i dodatnim
+
+print(liczby)
+liczby[3] = 666
+print(liczby[0:3])  # [54, 999, 12.34]
+print(liczby[:3])  # [54, 999, 12.34]
+print(liczby[2])  # 12.34
+print(liczby[-2])  # 567
+print(liczby[-2:])  # [567, 999]
