@@ -67,3 +67,13 @@ print(dictionary)
 dict_small = {'x': 20}
 dict_small.update([('a', 4), ('z', 89)])
 print(dict_small)  # {'x': 20, 'a': 4, 'z': 89}
+
+# input() - wprowadzanie danych
+
+# tekst = input("Podaj imię: ")
+# print(tekst)
+# # Podaj imię: Radek
+# # Radek
+
+# napisac aplikacje kalkulator
+# a + b
