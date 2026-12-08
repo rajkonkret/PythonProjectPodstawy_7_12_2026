@@ -95,3 +95,32 @@ print(lista2)  # [4, 5, 6, 5, 6, 7, 8] - jako kolejne elemnty listy
 tablica = [[1, 2], [3, 4]]
 print(tablica)  # [[1, 2], [3, 4]]
 # numpy - tablice/macierze
+
+print(lista)
+# ['Radek', 'Radek', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+# nadpisanie na wskazanym indeksie
+lista[1] = "Ania"
+print(lista)
+# ['Radek', 'Ania', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+# dopisanie elementu we wskazanym miejscu (indeksie)
+lista.insert(1, "Ola")
+print(lista)
+# ['Radek', 'Ola', 'Ania', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+# sprawdzenie indexu
+print(lista.index("Zenek"))  # 4
+
+# dopisac do listy eleemnt, który juz jest
+# sprawdzic indexx tego elementu
+lista.append("Tomek")
+print(lista)
+print(lista.index("Tomek"))
+# ['Radek', 'Ola', 'Ania', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek', 'Tomek']
+# indeks numer 3
+
+# usuniecie elementu z listy, pierwszy z lewej
+lista.remove("Tomek")
+print(lista)
+# ['Radek', 'Ola', 'Ania', 'Zenek', 'Klaudia', 'Kasia', 'Marek', 'Tomek']
