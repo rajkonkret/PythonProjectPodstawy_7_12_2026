@@ -65,3 +65,8 @@ if odp:
 else:
     print("False")
 # False
+
+# pobieramy od użytkownika liczbę od 0 do 100
+# jeśli wynik wynosi 90 i więcej -> bardzo dobry
+# jesli od 60 do 99 -> egzamin zdany
+# jesli ponizej -> egzamin niezdany
