@@ -176,3 +176,44 @@ print(liczby[:3])  # [54, 999, 12.34]
 print(liczby[2])  # 12.34
 print(liczby[-2])  # 567
 print(liczby[-2:])  # [567, 999]
+
+liczby = [54, 999, 12.34, 34, 567, 999]
+liczby.sort()  # zmienia oryginał
+print(liczby)  # [12.34, 34, 54, 567, 999, 999]
+
+liczby.append("A")
+print(liczby)  # [12.34, 34, 54, 567, 999, 999, 'A']
+
+# liczby.sort()  # TypeError: '<' not supported between instances of 'str' and 'int'
+
+print(ord("a"))  # kod ascii, 97
+# print(ord("AB"))  # TypeError: ord() expected a character, but string of length 2 found
+print(chr(97))  # "a"
+
+print(lista_copy)  # ['Radek', 'Ola', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+lista_copy.sort()
+print(lista_copy)  # ['Kasia', 'Klaudia', 'Marek', 'Ola', 'Radek', 'Zenek']
+
+lista_copy.append('Karolina')
+print(lista_copy)
+# ['Kasia', 'Klaudia', 'Marek', 'Ola', 'Radek', 'Zenek', 'Karolina']
+
+lista_copy.sort(reverse=True)
+print(lista_copy)
+# ['Zenek', 'Radek', 'Ola', 'Marek', 'Klaudia', 'Kasia', 'Karolina']
+
+tekst = "Pyth on ."
+
+# list(), []
+
+lista1 = [tekst]
+print(lista1)  # ['Pyth on .']
+
+#  rozpakowanie sekwencji
+lista_tekst = list(tekst)
+print(lista_tekst)
+# ['P', 'y', 't', 'h', ' ', 'o', 'n', ' ', '.']
+
+krotka = tuple(lista_copy)
+print(krotka)
+# ('Zenek', 'Radek', 'Ola', 'Marek', 'Klaudia', 'Kasia', 'Karolina')
