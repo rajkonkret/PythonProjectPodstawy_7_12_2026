@@ -85,3 +85,20 @@ else:
 a = "Radek"
 # jezeli długosc tekstu wieksza niz 3 wypisac:
 "Długość wynosi: ..., więcej niż 3."
+
+if len(a) > 3:
+    print("Długość wynosi:", len(a), "więcej niż 3.")
+# Długość wynosi: 5 więcej niż 3.
+
+n = len(a)
+if n > 3:
+    # print("Długość wynosi:", n, "więcej niż 3.")
+    print(f"Długość wynosi: {n}, więcej niż 3.")
+# Długość wynosi: 5, więcej niż 3.
+
+# walrus operator, operator morsa
+if (n := len(a)) > 3:
+    # print("Długość wynosi:", n, "więcej niż 3.")
+    print(f"Długość wynosi: {n}, więcej niż 3.")
+# Długość wynosi: 5, więcej niż 3.
+
