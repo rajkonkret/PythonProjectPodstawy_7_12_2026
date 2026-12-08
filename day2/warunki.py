@@ -109,15 +109,27 @@ if (n := len(a)) > 3:
 
 # 20% od 10000 do 39999
 # 40% od 40000 do 99999
-zarobki = int(input("Podaj zarobki: "))
-poatek = 0
-if zarobki < 10_000:
-    podatek = 0
-elif zarobki < 40_000:
-    podatek = 0.2
-elif zarobki < 100_000:
-    podatek = 0.4
-else:
-    podatek = 0.9
+# zarobki = int(input("Podaj zarobki: "))
+# poatek = 0
+# if zarobki < 10_000:
+#     podatek = 0
+# elif zarobki < 40_000:
+#     podatek = 0.2
+# elif zarobki < 100_000:
+#     podatek = 0.4
+# else:
+#     podatek = 0.9
+#
+# print(f"Podatek wynosi: {zarobki * podatek} pln.")
 
-print(f"Podatek wynosi: {zarobki * podatek} pln.")
+sum_zam = 150
+if sum_zam > 100:
+    rabat = 25
+else:
+    rabat = 0
+
+print("Rabat wynosi:", rabat)  # Rabat wynosi: 25
+
+# operator warunkowy
+rabat = 25 if sum_zam > 100 else 0
+print("Rabat wynosi:", rabat)  # Rabat wynosi: 25
