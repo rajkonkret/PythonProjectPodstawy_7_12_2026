@@ -29,4 +29,14 @@ print(dictionary.items())
 # dict_values(['Radek', 54])
 # dict_items([('imie', 'Radek'), ('wiek', 54)])
 
+# nadpisanie wartości
+dictionary['imie'] = "Tomek"
+print(dictionary)  # {'imie': 'Tomek', 'wiek': 54}
 
+dictionary['imie'] = ["Radek", "Tomek", "Anna"]
+print(dictionary)
+# {'imie': ['Radek', 'Tomek', 'Anna'], 'wiek': 54}
+
+# wypisac Tomek
+print(dictionary['imie'])  # ['Radek', 'Tomek', 'Anna']
+print(dictionary['imie'][1])  # Tomek
