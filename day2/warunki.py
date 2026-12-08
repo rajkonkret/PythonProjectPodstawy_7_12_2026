@@ -70,14 +70,18 @@ else:
 # jeśli wynik wynosi 90 i więcej -> bardzo dobry
 # jesli od 60 do 90 -> egzamin zdany
 # jesli ponizej -> egzamin niezdany
+#
+# punkty = int(input("Podaj liczbe punktów: "))
+#
+# if 90 <= punkty <= 100:
+#     print("Bardzo dobry")
+# elif 60 <= punkty < 90:
+#     print("egzamin zdany")
+# else:
+#     print("egzamin niezdany")
+# # Podaj liczbe punktów: 59
+# # egzamin niezdany
 
-punkty = int(input("Podaj liczbe punktów: "))
-
-if 90 <= punkty <= 100:
-    print("Bardzo dobry")
-elif punkty >= 60:
-    print("egzamin zdany")
-else:
-    print("egzamin niezdany")
-# Podaj liczbe punktów: 59
-# egzamin niezdany
+a = "Radek"
+# jezeli długosc tekstu wieksza niz 3 wypisac:
+"Długość wynosi: ..., więcej niż 3."
