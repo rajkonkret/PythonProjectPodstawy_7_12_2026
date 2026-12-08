@@ -78,3 +78,20 @@ print(lista_15[::3])  # [0, 3, 6, 9, 12] [start:stop:krok]
 
 print(lista[::-1])  # odwrotna kolejność
 # ['Marek', 'Kasia', 'Klaudia', 'Zenek', 'Tomek', 'Radek', 'Radek']
+
+print(list(range(5, 15, 2)))  # (start, stop, krok) [5, 7, 9, 11, 13]
+
+lista1 = [1, 2, 3]
+lista2 = [4, 5, 6]
+print(lista1 + lista2)  # [1, 2, 3, 4, 5, 6]
+
+lista1.append(list(range(5, 9)))
+print(lista1)  # [1, 2, 3, [5, 6, 7, 8]] - lista w liście
+
+lista2.extend(list(range(5, 9)))
+print(lista2)  # [4, 5, 6, 5, 6, 7, 8] - jako kolejne elemnty listy
+
+# python nie ma danych typu tablica (array)
+tablica = [[1, 2], [3, 4]]
+print(tablica)  # [[1, 2], [3, 4]]
+# numpy - tablice/macierze
