@@ -102,3 +102,7 @@ if (n := len(a)) > 3:
     print(f"Długość wynosi: {n}, więcej niż 3.")
 # Długość wynosi: 5, więcej niż 3.
 
+# pobrac zarobki
+# jsli zarobki mniejsz eniz 10000 podatek 0%,
+# dla pozostałych 90%
+# wypisać obliczony podatek
