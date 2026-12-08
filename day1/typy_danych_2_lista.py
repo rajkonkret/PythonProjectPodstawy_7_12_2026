@@ -45,3 +45,23 @@ print(lista[-2])  # Kasia
 #    -7         -6      -5       -4       -3         -2       -1
 
 # naukapythona.pl
+
+# slicowanie - fragment listy
+print(lista[0:3])  # ['Radek', 'Radek', 'Tomek']
+print(lista[:3])  # ['Radek', 'Radek', 'Tomek']
+
+print(lista[2:])  # ['Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek'], z ostatnim włacznie
+print(lista[2:6])  # ['Tomek', 'Zenek', 'Klaudia', 'Kasia'], bez ostatniego
+
+print(lista[2:10])  # ['Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+print(lista[15:20])  # [] - pusta lista
+
+print(lista[:])  # ['Radek', 'Radek', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+# ['Radek', 'Radek', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+#     0         1       2        3         4         5        6
+#    -7         -6      -5       -4       -3         -2       -1
+
+print(lista[-2:0])  # [5:0] -> []
+print(lista[0:-2])  # [0:5] -> ['Radek', 'Radek', 'Tomek', 'Zenek', 'Klaudia']
