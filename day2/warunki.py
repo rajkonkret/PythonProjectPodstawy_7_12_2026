@@ -15,7 +15,9 @@ if odp:
     print("Test")
 # Test
 
-odp = False
+# debugger - narzędzie do wykonywania kodu krok po kroku
+# pułapka - miejsce zatrzymania programu
+# odp = False
 if odp:
     print("Brawo")
     print("Brawo")
