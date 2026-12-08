@@ -34,3 +34,34 @@ print('Dalsza cześć programu')
 # Brawo
 # Brawo
 # Dalsza cześć programu
+
+odp = "Radek"
+print(bool(odp))  # True
+
+if odp:
+    print("Działa")
+# Działa
+
+if odp == "Radek":
+    print("Jestem Radek")
+else:
+    print("To nie Radek")
+# Jestem Radek
+
+
+odp = "Tomek"
+
+if odp == "Radek":
+    print("Jestem Radek")
+elif odp == "Tomek":
+    print("Jestem Tomek")
+else:
+    print("Inny")
+# Jestem Tomek
+
+odp = 0
+if odp:
+    print("True")
+else:
+    print("False")
+# False
