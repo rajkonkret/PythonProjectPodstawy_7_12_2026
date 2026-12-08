@@ -65,3 +65,16 @@ print(lista[:])  # ['Radek', 'Radek', 'Tomek', 'Zenek', 'Klaudia', 'Kasia', 'Mar
 
 print(lista[-2:0])  # [5:0] -> []
 print(lista[0:-2])  # [0:5] -> ['Radek', 'Radek', 'Tomek', 'Zenek', 'Klaudia']
+
+# wygenerowac listę z zakresu od 0 do 14
+# lista_15 = [0, 1, 2...]
+# range()
+lista_15 = list(range(15))  # od 0 do 14
+print(lista_15)
+# [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+
+print(lista_15[::2])  # [0, 2, 4, 6, 8, 10, 12, 14]
+print(lista_15[::3])  # [0, 3, 6, 9, 12] [start:stop:krok]
+
+print(lista[::-1])  # odwrotna kolejność
+# ['Marek', 'Kasia', 'Klaudia', 'Zenek', 'Tomek', 'Radek', 'Radek']
