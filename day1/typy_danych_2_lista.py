@@ -133,4 +133,30 @@ print(lista)
 zmienna = lista.pop()  # usunie ostatni element
 print(zmienna)  # Tomek
 
+# typy proste
+a = 1
+b = 3
+a = b
+print(f'{a=}, {b=}')  # a=3, b=3
 
+b = 9
+print(f'{a=}, {b=}')  # a=3, b=9
+
+# kolekcja
+lista2 = lista  # kopia adresu, referencji
+print(lista2)
+print(lista)
+# ['Radek', 'Ola', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+# ['Radek', 'Ola', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+lista_copy = lista.copy()  # kopia listy w nowym miejscu
+
+lista.clear()  # kasowanie elementów listy
+print(lista2)  # []
+print(lista)  # []
+print(lista_copy)  # ['Radek', 'Ola', 'Zenek', 'Klaudia', 'Kasia', 'Marek']
+
+# id()
+print(id(lista))  # 1787770952320
+print(id(lista2))  # 1787770952320
+print(id(lista_copy))  # 1787772878656
