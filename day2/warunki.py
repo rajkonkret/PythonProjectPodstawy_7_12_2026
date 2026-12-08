@@ -133,3 +133,40 @@ print("Rabat wynosi:", rabat)  # Rabat wynosi: 25
 # operator warunkowy
 rabat = 25 if sum_zam > 100 else 0
 print("Rabat wynosi:", rabat)  # Rabat wynosi: 25
+
+# napisac test z...
+# try pytania
+# punktacja
+
+# spam += 1    spam = spam + 1
+# spam -= 1    spam = spam - 1
+# spam *= 1    spam = spam * 1
+# spam /= 1    spam = spam / 1
+# spam %= 1    spam = spam % 1
+punkty = 0
+
+odp = input("Podaj Stolicę Francji:")
+if odp.strip().casefold() == "Paryż".casefold():
+    print("Odpowiedź prawidłowa")
+    # punkty = punkty + 1
+    punkty += 1
+else:
+    print("Błąd")
+
+odp = input("Kto drużyna wygrała Mundial 2026: ")
+if odp.strip().casefold() == "Hiszpania".casefold():
+    print("Odpowiedź prawidłowa")
+    # punkty = punkty + 1
+    punkty += 1
+else:
+    print("Błąd")
+
+odp = input("Jaki Król jest na banknocie 200zł: ")
+if odp.strip().casefold() == "Zygmunt".casefold():
+    print("Odpowiedź prawidłowa")
+    # punkty = punkty + 1
+    punkty += 1
+else:
+    print("Błąd")
+
+print("Punkty:", punkty)
