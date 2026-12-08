@@ -68,5 +68,16 @@ else:
 
 # pobieramy od użytkownika liczbę od 0 do 100
 # jeśli wynik wynosi 90 i więcej -> bardzo dobry
-# jesli od 60 do 99 -> egzamin zdany
+# jesli od 60 do 90 -> egzamin zdany
 # jesli ponizej -> egzamin niezdany
+
+punkty = int(input("Podaj liczbe punktów: "))
+
+if 90 <= punkty <= 100:
+    print("Bardzo dobry")
+elif punkty >= 60:
+    print("egzamin zdany")
+else:
+    print("egzamin niezdany")
+# Podaj liczbe punktów: 59
+# egzamin niezdany
