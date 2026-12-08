@@ -15,3 +15,15 @@ print(type(tupla_liczby))  # <class 'tuple'>
 tupla_jeden = (21,)  # PEP8 zaleca nawias
 print(type(tupla_jeden))  # <class 'tuple'>
 print(tupla_jeden)  # (21,)
+
+del tupla_jeden  # usunięcie całej tupli
+# print(tupla_jeden)  # NameError: name 'tupla_jeden' is not defined
+
+# tupla_liczby[0] = 123  # TypeError: 'tuple' object does not support item assignment
+
+print(tupla_imiona)  # ('Zenek', 'Marek', 'Radek', 'Ania')
+
+print(tupla_imiona.index("Radek"))  # index 2
+print(tupla_imiona.count("Radek"))  # wystepuje 1 raz
+
+print(len(tupla_imiona))  # długośc 4
