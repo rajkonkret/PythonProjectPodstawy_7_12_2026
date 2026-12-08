@@ -15,6 +15,7 @@ if odp:
     print("Test")
 # Test
 
+odp = False
 if odp:
     print("Brawo")
     print("Brawo")
@@ -24,3 +25,10 @@ if odp:
     print("Brawo")
 
 print('Dalsza cześć programu')
+# Brawo
+# Brawo
+# Brawo
+# Brawo
+# Brawo
+# Brawo
+# Dalsza cześć programu
