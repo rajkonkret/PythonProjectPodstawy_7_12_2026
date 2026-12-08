@@ -41,3 +41,31 @@ print(zbior)  # {66, 777, 11, 44, 18, 22, 24, 25}
 zmienna = zbior.pop()
 print(f"Zmienna: {zmienna}")  # Zmienna: 66
 print("Zmienna:", zmienna)  # Zmienna: 66
+
+zbior_2 = {667, 11, 44, 12.34, 18, 52, 667, 62}
+print(zbior_2)  # {18, 667, 52, 11, 44, 12.34, 62}
+print(type(zbior_2))  # <class 'set'>
+
+# operacje na zbiorach
+
+# suma zbiorów, zwracają nowy zbiór
+print(zbior | zbior_2)
+print(zbior.union(zbior_2))
+# {777, 11, 44, 12.34, 18, 52, 22, 24, 25, 667, 62}
+# {777, 11, 44, 12.34, 18, 52, 22, 24, 25, 667, 62}
+
+# część wspólna zbiorów
+print(zbior & zbior_2)
+print(zbior.intersection(zbior_2))
+# {18, 11, 44}
+# {18, 11, 44}
+
+# różnica zbiorów
+print(zbior - zbior_2)
+print(zbior.difference(zbior_2))
+# {24, 777, 22, 25}
+# {24, 777, 22, 25}
+
+# zmienia bazowy
+zbior.update(zbior_2)
+print(zbior)  # {777, 11, 44, 12.34, 18, 52, 22, 24, 25, 667, 62}
