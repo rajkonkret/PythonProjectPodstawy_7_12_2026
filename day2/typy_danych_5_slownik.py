@@ -77,3 +77,9 @@ print(dict_small)  # {'x': 20, 'a': 4, 'z': 89}
 
 # napisac aplikacje kalkulator
 # a + b
+a = int(input("Podaj wartośc a:"))
+b = input("Podaj wartośc b:")
+print(int(a) + float(b))
+# Podaj wartośc a:6
+# Podaj wartośc b:9
+# 15.0
