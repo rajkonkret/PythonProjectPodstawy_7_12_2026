@@ -129,6 +129,29 @@ for i in range(10, 0, -2):
     print(i)
 
 lista_nazwy = ["Ala", "Tomek", "Zenek", "Basia"]
+# lista_nazwy = ["Ala", "Tomek", "Zenek", "Basia", "Marta"]
+# IndexError: list index out of range dla różnych długosci list
 wiek = [24, 18, 34, 37]
 
+# # Ala 24
+# for i in range(len(lista_nazwy)):
+#     print(lista_nazwy[i], wiek[i])
+# # Ala 24
+# # Tomek 18
+# # Zenek 34
+# # Basia 37
+
+# zip() - łaczy kolekcji
+for i in zip(lista_nazwy, wiek):
+    print(i)
+# ('Ala', 24)
+# ('Tomek', 18)
+# ('Zenek', 34)
+# ('Basia', 37)
+
+for o, w in zip(lista_nazwy, wiek):
+    print(o, w)
 # Ala 24
+# Tomek 18
+# Zenek 34
+# Basia 37
