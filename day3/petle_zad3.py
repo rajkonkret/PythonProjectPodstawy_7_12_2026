@@ -25,6 +25,7 @@ while True:
 
     liczba = input("Wprowadz liczbę całkowitą: ")  # str
 
+    # A string is numeric if all characters in the string are numeric
     if liczba.isnumeric():
         liczby.append(liczba)
         liczby_int.append(int(liczba))
@@ -39,3 +40,7 @@ print(liczby_int)
 # Wprowadz liczbę całkowitą: a
 # ['1', '2', '3']
 # [1, 2, 3]
+
+# Wprowadz liczbę całkowitą: 1.6
+# []
+# []
