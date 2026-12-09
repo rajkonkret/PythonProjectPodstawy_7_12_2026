@@ -127,3 +127,8 @@ for i in range(-10, 0, 2):  # (start, stop, krok)
 
 for i in range(10, 0, -2):
     print(i)
+
+lista_nazwy = ["Ala", "Tomek", "Zenek", "Basia"]
+wiek = [24, 18, 34, 37]
+
+# Ala 24
