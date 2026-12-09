@@ -36,6 +36,7 @@ print(type(object_date))  # <class 'datetime.datetime'>
 tomorrow = today + timedelta(days=1)
 print(tomorrow)  # 2026-12-10
 
+print(50 * "-")
 products = [
     {"sku": 1, "exp_date": today, "price": 200},
     {"sku": 2, "exp_date": today, "price": 200},
@@ -44,3 +45,34 @@ products = [
     {"sku": 5, "exp_date": tomorrow, "price": 200},
     {"sku": 6, "exp_date": today, "price": 200},
 ]
+
+for p in products:
+    # print(p)
+    # print(p['price'])
+
+    # if p['exp_date'] == today:
+    #     pass
+
+    if p['exp_date'] != today:
+        continue
+
+    p['price'] *= 0.6  # price = price * 0.6
+
+    print(f"""
+Price for sku: {p['sku']}
+is now: {p['price']:.2f}
+""")
+# Price for sku: 1
+# is now: 120.00
+#
+#
+# Price for sku: 2
+# is now: 120.00
+#
+#
+# Price for sku: 4
+# is now: 120.00
+#
+#
+# Price for sku: 6
+# is now: 120.00
