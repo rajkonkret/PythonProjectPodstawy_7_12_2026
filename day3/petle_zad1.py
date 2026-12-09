@@ -98,3 +98,23 @@ for i in range(len(lista_nazwy)):  # pod i podtsawia index
 # enemurate() - numeruje i zwraca numer i element kolekcji
 for p in enumerate(lista_nazwy):
     print(p)
+# (0, 'Ala')
+# (1, 'Tomek')
+# (2, 'Zenek')
+# (3, 'Basia') -> 3, Basia
+a, b = (2, 'Zenek')
+print(a, b)
+
+for i, o in enumerate(lista_nazwy):
+    print(i, o)
+# 0 Ala
+# 1 Tomek
+# 2 Zenek
+# 3 Basia
+
+for i, o in enumerate(lista_nazwy, start=1):
+    print(i, o)
+# 1 Ala
+# 2 Tomek
+# 3 Zenek
+# 4 Basia
