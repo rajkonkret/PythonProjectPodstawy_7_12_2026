@@ -48,3 +48,5 @@ for losowanie in range(10):
     # print(lista_wyn)
     print(losowanie, lista_wyn)
 # [27, 1, 48, 39, 30, 47]
+
+#
