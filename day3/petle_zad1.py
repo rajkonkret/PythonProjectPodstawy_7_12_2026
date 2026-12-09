@@ -63,3 +63,10 @@ print(lista_parz)  # [0, 2, 4, 6, 8]
 # list comprehensions
 lista_parz = [j for j in range(10) if j % 2 == 0]
 print(lista_parz)  # [0, 2, 4, 6, 8]
+
+# wypisac elementy z listy za pomoca for
+for i in range(len(lista_parz)):  # pod i podtsawia index
+    print(lista_parz[i])
+
+for c in lista_parz:  # pod c podstawia element
+    print(c)
