@@ -1,5 +1,6 @@
 # pętla - możliwośc wykonania kodu wielokrotnie
 # for - pętla iteracyjna
+import random
 
 for i in range(5):  # od 0 do 4
     print(i)
@@ -32,3 +33,16 @@ for i in range(10):
 
 # lotto na pętle
 # wyniki do listy
+
+lista_wyn = []
+lista_kule = list(range(1, 50))
+print(lista_kule)
+
+for _ in range(6):
+    kula = random.choice(lista_kule)
+    # print(kula)
+    lista_kule.remove(kula)
+    lista_wyn.append(kula)
+
+print(lista_wyn)
+# [27, 1, 48, 39, 30, 47]
