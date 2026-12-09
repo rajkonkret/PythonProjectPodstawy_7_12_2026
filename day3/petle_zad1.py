@@ -29,3 +29,6 @@ for i in range(10):
 # 4 parzysta
 # 6 parzysta
 # 8 parzysta
+
+# lotto na pętle
+# wyniki do listy
