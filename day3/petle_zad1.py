@@ -170,7 +170,13 @@ print(c, d)
 a, (c, d) = (1, ('Tomek', 18))
 print(a, c, d)  # 1 Tomek 18
 
+# lista_nazwy = ["Ala", "Tomek", "Zenek", "Basia"]
+lista_nazwy = ["Ala", "Tomek", "Zenek", "Basia", "Marta"]
+# IndexError: list index out of range dla różnych długosci list
+wiek = [24, 18, 34, 37]
 for i, (o, w) in enumerate(zip(lista_nazwy, wiek)):
+# for i, (o, w) in enumerate(zip(lista_nazwy, wiek, strict=True)):
+    # ValueError: zip() argument 2 is shorter than argument 1
     print(i, o, w)
 # 0 Ala 24
 # 1 Tomek 18
