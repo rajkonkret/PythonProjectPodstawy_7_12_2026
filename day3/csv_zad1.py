@@ -37,13 +37,15 @@ products = [
     {"sku": 6, "exp_date": 'today', "price": 200},
 ]
 
-filename = "records_discount.csv"
+# filename = "records_discount.csv"
+filename = "records_discount_semi.csv"
 
 list_columns = [key for key in products[0]]
 
 with open(filename, "w", newline="") as csv_f:
     # csv_writer = csv.DictWriter(csv_f, fieldnames=list_columns)
-    csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys())
+    # csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys())
+    csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys(), delimiter=";")
 
     csv_writer.writeheader()
     csv_writer.writerows(products)  # writerows
