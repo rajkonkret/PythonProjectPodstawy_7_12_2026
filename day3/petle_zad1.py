@@ -70,3 +70,14 @@ for i in range(len(lista_parz)):  # pod i podtsawia index
 
 for c in lista_parz:  # pod c podstawia element
     print(c)
+
+lista_nazwy = ["Ala", "Tomek", "Zenek", "Basia"]
+
+for p in lista_nazwy:
+    print(p)
+# Ala
+# Tomek
+# Zenek
+# Basia
+
+# 0 Ala
