@@ -15,3 +15,16 @@ lista = ["Radek", "Tomek", "Zenek", "Ania", "Kasia"]
 print(lista[random.randrange(len(lista))])  # Ania
 
 print(random.choice(lista))  # Ania
+
+lista_kule = list(range(1, 50))
+print(lista_kule)
+
+kula = random.choice(lista_kule)
+print(kula)
+lista_kule.remove(kula)
+
+print(random.choices(lista_kule, k=6))  # [20, 24, 36, 36, 17, 8], z powtórzeniami
+print(random.sample(lista_kule, k=6))  # [2, 22, 10, 17, 40, 44], bez powtózeń
+print(random.sample(lista_kule, 6))  # [2, 22, 10, 17, 40, 44], bez powtózeń
+# [20, 19, 43, 30, 45, 48]
+# [43, 49, 4, 11, 22, 37]
