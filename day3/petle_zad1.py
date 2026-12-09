@@ -59,3 +59,7 @@ for i in range(10):
         lista_parz.append(i)
 
 print(lista_parz)  # [0, 2, 4, 6, 8]
+
+# list comprehensions
+lista_parz = [j for j in range(10) if j % 2 == 0]
+print(lista_parz)  # [0, 2, 4, 6, 8]
