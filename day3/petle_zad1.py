@@ -155,3 +155,24 @@ for o, w in zip(lista_nazwy, wiek):
 # Tomek 18
 # Zenek 34
 # Basia 37
+
+# 0 Ala 24
+for i in enumerate(zip(lista_nazwy, wiek)):
+    print(i)
+# (0, ('Ala', 24))
+# (1, ('Tomek', 18))
+# (2, ('Zenek', 34))
+# (3, ('Basia', 37))
+a, b = (0, ('Ala', 24))
+print(a, b)
+c, d = ('Ala', 24)
+print(c, d)
+a, (c, d) = (1, ('Tomek', 18))
+print(a, c, d)  # 1 Tomek 18
+
+for i, (o, w) in enumerate(zip(lista_nazwy, wiek)):
+    print(i, o, w)
+# 0 Ala 24
+# 1 Tomek 18
+# 2 Zenek 34
+# 3 Basia 37
