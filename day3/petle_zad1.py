@@ -49,4 +49,8 @@ for losowanie in range(10):
     print(losowanie, lista_wyn)
 # [27, 1, 48, 39, 30, 47]
 
-#
+# ctrl / - komentarz
+# parzyste do listy
+for i in range(10):
+    if i % 2 == 0:  # modulo
+        print(i, "parzysta")
