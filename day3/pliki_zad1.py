@@ -10,3 +10,12 @@
 
 with open("test.log", "w") as f:
     f.write("Powitanie\n")
+
+# x
+# FileExistsError: [Errno 17] File exists: 'test.log'
+# with open("test.log", "x") as f:
+#     f.write("Powitanie\n")
+
+with open("test.log", "w") as f:
+    f.write("Nowe dane\n")
+    f.write("Nowe dane kolejne\n")
