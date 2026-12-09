@@ -13,7 +13,8 @@ try:
     # print(5 / 0)
     # int("W")
     # print("Ania" + 2)
-    raise KeyError("Bład klucza")
+    # raise KeyError("Bład klucza")
+    wynik = 90 / 3
 except ZeroDivisionError:
     print("Nie dziel przez zero")
 except ValueError:
@@ -22,6 +23,10 @@ except TypeError:
     print("Bład typu")
 except Exception as e:
     print("Bład:", e)
+else:  # tylko gdy nie ma błedu
+    print(wynik)
+finally:  # wykonana się zawsze
+    print("kolejny wiersz")
 
 print("Dalsza częśc programu")
 # Nie dziel przez zero
@@ -29,4 +34,11 @@ print("Dalsza częśc programu")
 #
 # Process finished with exit code 0
 # Bład: 'Bład klucza'
+# Dalsza częśc programu
+
+# 30.0
+# Dalsza częśc programu
+
+# 30.0
+# kolejny wiersz
 # Dalsza częśc programu
