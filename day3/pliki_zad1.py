@@ -6,4 +6,7 @@
 # fh.close()
 
 # context manager
-# with -
+# with - context manager w pythonie
+
+with open("test.log", "w") as f:
+    f.write("Powitanie\n")
