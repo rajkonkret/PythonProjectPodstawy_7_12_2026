@@ -18,3 +18,24 @@ licznik = 0
 while licznik < 10:
     licznik += 1
     print('Komunikat 3 !!!')
+
+liczby = []
+liczby_int = []
+while True:
+
+    liczba = input("Wprowadz liczbę całkowitą: ")  # str
+
+    if liczba.isnumeric():
+        liczby.append(liczba)
+        liczby_int.append(int(liczba))
+    else:
+        break
+
+print(liczby)
+print(liczby_int)
+# Wprowadz liczbę całkowitą: 1
+# Wprowadz liczbę całkowitą: 2
+# Wprowadz liczbę całkowitą: 3
+# Wprowadz liczbę całkowitą: a
+# ['1', '2', '3']
+# [1, 2, 3]
