@@ -81,3 +81,20 @@ for p in lista_nazwy:
 # Basia
 
 # 0 Ala
+for p in lista_nazwy:
+    print(lista_nazwy.index(p), p)
+# 0 Ala
+# 1 Tomek
+# 2 Zenek
+# 3 Basia
+
+for i in range(len(lista_nazwy)):  # pod i podtsawia index
+    print(i, lista_nazwy[i])
+# 0 Ala
+# 1 Tomek
+# 2 Zenek
+# 3 Basia
+
+# enemurate() - numeruje i zwraca numer i element kolekcji
+for p in enumerate(lista_nazwy):
+    print(p)
