@@ -33,16 +33,18 @@ for i in range(10):
 
 # lotto na pętle
 # wyniki do listy
+# 10 losowan
+for losowanie in range(10):
+    lista_wyn = []
+    lista_kule = list(range(1, 50))
+    # print(lista_kule)
 
-lista_wyn = []
-lista_kule = list(range(1, 50))
-print(lista_kule)
+    for _ in range(6):
+        kula = random.choice(lista_kule)
+        # print(kula)
+        lista_kule.remove(kula)
+        lista_wyn.append(kula)
 
-for _ in range(6):
-    kula = random.choice(lista_kule)
-    # print(kula)
-    lista_kule.remove(kula)
-    lista_wyn.append(kula)
-
-print(lista_wyn)
+    # print(lista_wyn)
+    print(losowanie, lista_wyn)
 # [27, 1, 48, 39, 30, 47]
