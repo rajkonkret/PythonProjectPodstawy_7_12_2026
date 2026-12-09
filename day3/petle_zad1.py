@@ -51,6 +51,11 @@ for losowanie in range(10):
 
 # ctrl / - komentarz
 # parzyste do listy
+
+lista_parz = []
 for i in range(10):
     if i % 2 == 0:  # modulo
         print(i, "parzysta")
+        lista_parz.append(i)
+
+print(lista_parz)  # [0, 2, 4, 6, 8]
