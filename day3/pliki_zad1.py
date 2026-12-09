@@ -19,3 +19,9 @@ with open("test.log", "w") as f:
 with open("test.log", "w") as f:
     f.write("Nowe dane\n")
     f.write("Nowe dane kolejne\n")
+
+# a
+with open("test.log", "a") as f:
+    f.write("Dodane\n")
+    f.write("Dodane\n")
+    f.write("Dodane\n")
