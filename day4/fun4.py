@@ -14,7 +14,7 @@ def fun1():
     return fun2  # zwraca adres funkcji (referencje)
 
 
-xfun = fun1()  # To jest fun1
+xfun = fun1()  # To jest fun1, przypisanie adresu
 print(xfun)  # <function fun1.<locals>.fun2 at 0x0000027526CCBE20>
 print(type(xfun))  # <class 'function'>
 xfun()  # To jest fun2
