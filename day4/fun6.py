@@ -6,7 +6,7 @@
 import statistics
 
 
-def srednia(name=None, *cyfry):
+def srednia(name=None, *cyfry):  # dowolna ilośc arg pozycyjnych
     print(cyfry)
 
     count = len(cyfry)
