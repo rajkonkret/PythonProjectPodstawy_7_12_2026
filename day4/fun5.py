@@ -20,3 +20,12 @@ def kantor(waluta):
 
 kantor_eur = kantor("eur")
 kantor_eur(1000)  # Wymieniam 1000 usd na 4000.0 pln.
+kantor_eur(1000)  # Wymieniam 1000 usd na 4000.0 pln.
+kantor_eur(1000)  # Wymieniam 1000 usd na 4000.0 pln.
+kantor_eur(1000)  # Wymieniam 1000 usd na 4000.0 pln.
+
+kantor_usd = kantor("usd")
+kantor_eur(10000)
+kantor_usd(10000)
+# Wymieniam 10000 usd na 40000.0 pln.
+# Wymieniam 10000 eur na 44500.0 pln.
