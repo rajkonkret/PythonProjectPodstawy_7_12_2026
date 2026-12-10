@@ -35,3 +35,13 @@ with open('nasze_dane_s.json', "w") as f:
 #     "czy_pali": null,
 #     "name": "Radek"
 # }
+
+# odczyt
+with open("nasze_dane.json", "r") as f:
+    data = json.load(f)
+
+print(data)
+# {'name': 'Radek', 'age': 40, 'czy_pali': None}
+print(type(data))  # <class 'dict'>
+
+print("Imie:", data['name'])  # Imie: Radek
