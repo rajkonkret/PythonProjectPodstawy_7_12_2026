@@ -12,6 +12,14 @@ class Human:
     # pass
     """Klasa Human opisująca człowieka w Pythonie"""
 
+    imie = ""
+    wiek = None
+    plec = "k"
+
+    def powitanie(self):
+        print(f"Nazywam się: {self.imie}")
+        # self - obiekt
+
 
 print(Human.__doc__)
 # Klasa Human opisująca człowieka w Pythonie
@@ -19,3 +27,42 @@ print(Human.__doc__)
 #  pydoc -w kl1 - plik html
 # cd day4 - przejscie do katalogu day4
 # cd .. - wyjscie do wyżsego katalogu
+
+cz1 = Human()
+print(cz1)  # <__main__.Human object at 0x0000023614DDFA10>
+
+print(cz1.imie)
+print(cz1.wiek)
+print(cz1.plec)
+
+cz1.imie = "Radek"
+cz1.wiek = 67
+cz1.plec = "m"
+
+print(cz1.imie)
+print(cz1.wiek)
+print(cz1.plec)
+# Radek
+# 67
+# m
+cz1.powitanie()
+# Nazywam się: Radek
+
+cz2 = Human()
+print(cz2)  # <__main__.Human object at 0x0000023614DDFA10>
+
+print(cz2.imie)
+print(cz2.wiek)
+print(cz2.plec)
+
+cz2.imie = "Anna"
+cz2.wiek = 33
+
+print(cz2.imie)
+print(cz2.wiek)
+print(cz2.plec)
+cz2.powitanie()
+# Anna
+# 33
+# k
+# Nazywam się: Anna
