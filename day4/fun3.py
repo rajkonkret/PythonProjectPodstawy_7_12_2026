@@ -17,6 +17,7 @@ def dodaj3():
     a = 7  # uzywamy globalnej zmiennej
     b = 90
     print(a + b)
+    c = a + b
 
 
 print(f"Wartość a z góry {a}")  # Wartość a z góry 10
@@ -28,3 +29,4 @@ dodaj3()  # 97
 print(f"Wartość a z góry {a}")  # Wartość a z góry 7
 print(a, b)  # 7 10
 dodaj2()  # 17
+# print(c)  # NameError: name 'c' is not defined
