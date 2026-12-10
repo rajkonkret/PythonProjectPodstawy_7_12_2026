@@ -45,3 +45,17 @@ print(data)
 print(type(data))  # <class 'dict'>
 
 print("Imie:", data['name'])  # Imie: Radek
+
+# zamiana słownika na json
+json_text = json.dumps(data)
+print(json_text)
+# {"name": "Radek", "age": 40, "czy_pali": null}
+print(type(json_text))  # <class 'str'>
+
+# zamiana jsona na słownik
+dict_json = json.loads(json_text)
+print(type(dict_json))  # <class 'dict'>
+print(dict_json)
+# {'name': 'Radek', 'age': 40, 'czy_pali': None}
+
+print("Imie:", dict_json['name'])  # Imie: Radek
