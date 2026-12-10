@@ -20,6 +20,13 @@ class Human:
         print(f"Nazywam się: {self.imie}")
         # self - obiekt
 
+    def ruszaj(self):
+
+        if self.plec == "m":
+            print("Ruszyłem w drogę")
+        else:
+            print("Ruszyłąm w drogę")
+
 
 print(Human.__doc__)
 # Klasa Human opisująca człowieka w Pythonie
@@ -66,3 +73,8 @@ cz2.powitanie()
 # 33
 # k
 # Nazywam się: Anna
+
+cz1.ruszaj()
+cz2.ruszaj()
+# Ruszyłem w drogę
+# Ruszyłąm w drogę
