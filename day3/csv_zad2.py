@@ -14,10 +14,11 @@ with open(filename, "r") as f:
 
     # StopIteration
     f.seek(0)  # ustaw odczyt od początku
+
     # csv_reader = csv.reader(f, delimiter=";")
     csv_reader = csv.reader(f, delimiter=dialect.delimiter)
-
     print(csv_reader)
+
     # print(csv_reader.dialect.delimiter)
 
     # StopIteration - koniec danych
