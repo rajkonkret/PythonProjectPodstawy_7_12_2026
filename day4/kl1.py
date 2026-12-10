@@ -27,6 +27,9 @@ class Human:
         else:
             print("Ruszyłąm w drogę")
 
+    def __str__(self) -> str:
+        return f"{self.imie} {self.wiek} {self.plec}"
+
 
 print(Human.__doc__)
 # Klasa Human opisująca człowieka w Pythonie
@@ -78,3 +81,7 @@ cz1.ruszaj()
 cz2.ruszaj()
 # Ruszyłem w drogę
 # Ruszyłąm w drogę
+
+# po dopisaniu __str__
+print(cz2)
+# Anna 33 k
