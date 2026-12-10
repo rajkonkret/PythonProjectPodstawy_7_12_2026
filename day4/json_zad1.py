@@ -1,0 +1,18 @@
+# { "name":"John", "age":30, "city":"New York", "date":null}
+#  json - dane typu klucz - wartość
+# zawsze podwójne cudzysłowia
+# None  -> null
+# True -> true
+# odpowiednikiem jsona jest słownik
+
+#  orjson
+import json
+
+person_dict = {'name': 'Radek', 'age': 40, 'czy_pali': None}
+print(type(person_dict))  # <class 'dict'>
+print(person_dict)  # {'name': 'Radek', 'age': 40, 'czy_pali': None}
+
+# zapis danych do pliku jako json
+with open('nasze_dane.json', "w") as f:
+    json.dump(person_dict, f)
+# {"name": "Radek", "age": 40, "czy_pali": null}
