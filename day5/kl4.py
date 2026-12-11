@@ -46,6 +46,16 @@ class Kura(Ptak):
 
 # dodanie klasy Orzel
 #
+class Orzel(Ptak):
+    """
+    Klasa Orzel dziedziczy po kalsie Ptak
+    """
+
+    def wydaj_odglos(self):
+        print("Kier kir kier kiir kier")
+
+    def polowanie(self):
+        print(f"Tu {self.gatunek}, rozpoczynam polowanie.")
 
 
 # TypeError: Can't instantiate abstract class Ptak without an implementation
@@ -61,3 +71,19 @@ kur2 = Kura("Kura zielononóżka")
 kur2.latam()
 # Tu Kura zielononóżka Ja nie latam
 kur2.wydaj_odglos()
+
+or2 = Orzel("Orzel Bielik", 51)
+or2.wydaj_odglos()
+or2.latam()
+# Kier kir kier kiir kier
+# Tu Orzel Bielik Lecę z szybkością: 51 km/h
+or2.polowanie()
+# Tu Orzel Bielik, rozpoczynam polowanie.
+
+#  polimorfizm
+# obiekty róznych klas mają wspolne elementy
+lista = [or2, kur2]
+for i in lista:
+    i.wydaj_odglos()
+# Kier kir kier kiir kier
+# Ko ko ko koko
