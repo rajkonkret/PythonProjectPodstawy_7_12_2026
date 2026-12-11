@@ -2,6 +2,7 @@
 from abc import ABC, abstractmethod
 
 
+# klasa abstrakcyjna - nie mozna tworzyc obiektów tej klasy
 class Ptak(ABC):
     """
     Klasa Ptak opisująca ptaka w Pythonie
@@ -19,7 +20,7 @@ class Ptak(ABC):
     def latam(self):
         print("Tu", self.gatunek, "Lecę z szybkością:", self.szybkosc, "km/h")
 
-    @abstractmethod
+    @abstractmethod  # metoda abstrakcyjna
     def wydaj_odglos(self):
         pass
 
@@ -40,12 +41,14 @@ class Kura(Ptak):
         print("Tu", self.gatunek, "Ja nie latam")
 
 
-or1 = Ptak("Orzeł", 50)
-or1.latam()
-# Tu Orzeł Lecę z szybkością: 50 km/h
-print(or1)  # Orzeł 50
-kur1 = Ptak("Kura", 0)
-kur1.latam()  # Tu Kura Lecę z szybkością: 0 km/h
+# TypeError: Can't instantiate abstract class Ptak without an implementation
+# for abstract method 'wydaj_odglos'
+# or1 = Ptak("Orzeł", 50)
+# or1.latam()
+# # Tu Orzeł Lecę z szybkością: 50 km/h
+# print(or1)  # Orzeł 50
+# kur1 = Ptak("Kura", 0)
+# kur1.latam()  # Tu Kura Lecę z szybkością: 0 km/h
 
 kur2 = Kura("Kura zielononóżka")
 kur2.latam()
