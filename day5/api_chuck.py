@@ -16,3 +16,12 @@
 # Read (Retrieve)	SELECT	        GET	                read / take
 # Update        	UPDATE	        POST / PUT / PATCH	write
 # Delete (Destroy)	DELETE	        DELETE	            dispose
+
+# https://github.com/public-apis/public-apis
+
+# klient http
+# httpx, niquest
+import requests
+# pip install requests
+
+url = "https://api.chucknorris.io/jokes/random"
