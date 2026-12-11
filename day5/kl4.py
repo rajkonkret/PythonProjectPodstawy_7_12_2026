@@ -48,7 +48,7 @@ class Kura(Ptak):
 #
 class Orzel(Ptak):
     """
-    Klasa Orzel dziedziczy po kalsie Ptak
+    Klasa Orzel dziedziczy po klasie Ptak
     """
 
     def wydaj_odglos(self):
