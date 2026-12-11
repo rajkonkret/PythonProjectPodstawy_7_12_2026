@@ -51,3 +51,4 @@ with open('icon.png', "wb") as f:
     f.write(response_img.content)
 
 print("Zdjęcie zapisane.")
+# https://openweathermap.org/
