@@ -1,4 +1,8 @@
-class Ptak:
+# klasa abstrakcyjna
+from abc import ABC, abstractmethod
+
+
+class Ptak(ABC):
     """
     Klasa Ptak opisująca ptaka w Pythonie
     """
@@ -14,6 +18,10 @@ class Ptak:
 
     def latam(self):
         print("Tu", self.gatunek, "Lecę z szybkością:", self.szybkosc, "km/h")
+
+    @abstractmethod
+    def wydaj_odglos(self):
+        pass
 
     def __str__(self) -> str:
         return f"{self.gatunek} {self.szybkosc}"
@@ -38,3 +46,7 @@ or1.latam()
 print(or1)  # Orzeł 50
 kur1 = Ptak("Kura", 0)
 kur1.latam()  # Tu Kura Lecę z szybkością: 0 km/h
+
+kur2 = Kura("Kura zielononóżka")
+kur2.latam()
+# Tu Kura zielononóżka Ja nie latam
