@@ -40,6 +40,10 @@ class Kura(Ptak):
     def latam(self):
         print("Tu", self.gatunek, "Ja nie latam")
 
+# dodanie klasy Orzel
+#
+
+
 
 # TypeError: Can't instantiate abstract class Ptak without an implementation
 # for abstract method 'wydaj_odglos'
