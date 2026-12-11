@@ -19,6 +19,19 @@ class Ptak:
         return f"{self.gatunek} {self.szybkosc}"
 
 
+# dziedziczenie
+class Kura(Ptak):
+    """
+    Klasa Kura dziedziczy po klasie Ptak
+    """
+
+    def __init__(self, gatunek):
+        super().__init__(gatunek, 0)  # musimy wywołac z klasy nadrzędnej super()
+
+    def latam(self):
+        print("Tu", self.gatunek, "Ja nie latam")
+
+
 or1 = Ptak("Orzeł", 50)
 or1.latam()
 # Tu Orzeł Lecę z szybkością: 50 km/h
