@@ -22,6 +22,32 @@
 # klient http
 # httpx, niquest
 import requests
+
 # pip install requests
 
 url = "https://api.chucknorris.io/jokes/random"
+
+response = requests.get(url)
+print(response)  # <Response [200]>
+# 200 ok
+# 3xx warningi, przekierowania
+# 4xx 404 brak strony, 400 Bad Request
+# 5xx błedy po stronie serwera  500 Internal Server Error
+# https://pl.wikipedia.org/wiki/Kod_odpowiedzi_HTTP
+
+print(response.text)
+
+data = response.json()
+print(data)
+print(type(data))  # <class 'dict'>
+
+print("Kawał:", data['value'])
+
+icon_url = data['icon_url']
+print(icon_url)  # https://api.chucknorris.io/img/avatar/chuck-norris.png
+
+response_img = requests.get(icon_url)
+with open('icon.png', "wb") as f:
+    f.write(response_img.content)
+
+print("Zdjęcie zapisane.")
